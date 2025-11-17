@@ -8,58 +8,58 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Whitish/greenish gradient with forest green highlights */
-    --background: 120 20% 96%;
-    --foreground: 140 35% 15%;
+    /* Pastel backgrounds with vivid interactive elements */
+    --background: 140 30% 95%;
+    --foreground: 270 30% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 140 35% 15%;
+    --card-foreground: 270 30% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 140 35% 15%;
+    --popover-foreground: 270 30% 15%;
 
-    --primary: 99 47% 17%; /* #254117 */
-    --primary-foreground: 120 20% 96%;
+    --primary: 270 75% 55%; /* Vivid purple for buttons */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 120 15% 90%;
-    --secondary-foreground: 140 35% 15%;
+    --secondary: 140 35% 88%;
+    --secondary-foreground: 270 30% 15%;
 
-    --muted: 120 15% 92%;
-    --muted-foreground: 140 25% 40%;
+    --muted: 140 30% 93%;
+    --muted-foreground: 270 20% 40%;
 
-    --accent: 130 50% 35%;
-    --accent-foreground: 120 20% 96%;
+    --accent: 280 80% 60%; /* Vivid purple accent */
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 120 20% 96%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 120 15% 85%;
-    --input: 120 15% 90%;
-    --ring: 99 47% 17%;
+    --border: 140 25% 88%;
+    --input: 140 30% 93%;
+    --ring: 270 75% 55%;
 
     --radius: 0.75rem;
 
-    /* Greenish gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(99 47% 17%), hsl(130 50% 35%));
-    --gradient-hero: linear-gradient(180deg, hsl(120 20% 96%), hsl(120 15% 92%));
-    --gradient-glow: radial-gradient(circle at center, hsl(99 47% 17% / 0.08), transparent 70%);
+    /* Vivid gradients for interactive elements */
+    --gradient-primary: linear-gradient(135deg, hsl(270 75% 55%), hsl(280 80% 60%));
+    --gradient-hero: linear-gradient(180deg, hsl(0 0% 98%), hsl(140 30% 95%));
+    --gradient-glow: radial-gradient(circle at center, hsl(270 75% 55% / 0.12), transparent 70%);
     
-    /* Glowing effects */
-    --glow-primary: 0 0 20px hsl(99 47% 17% / 0.3), 0 0 40px hsl(99 47% 17% / 0.15);
-    --glow-accent: 0 0 20px hsl(130 50% 35% / 0.3), 0 0 40px hsl(130 50% 35% / 0.15);
+    /* Vivid glowing effects */
+    --glow-primary: 0 0 20px hsl(270 75% 55% / 0.4), 0 0 40px hsl(270 75% 55% / 0.2);
+    --glow-accent: 0 0 20px hsl(280 80% 60% / 0.4), 0 0 40px hsl(280 80% 60% / 0.2);
     
     /* Smooth transitions */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-glow: box-shadow 0.3s ease, transform 0.3s ease;
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 140 35% 15%;
-    --sidebar-primary: 99 47% 17%;
-    --sidebar-primary-foreground: 120 20% 96%;
-    --sidebar-accent: 120 15% 90%;
-    --sidebar-accent-foreground: 140 35% 15%;
-    --sidebar-border: 120 15% 85%;
-    --sidebar-ring: 99 47% 17%;
+    --sidebar-foreground: 270 30% 15%;
+    --sidebar-primary: 270 75% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 140 35% 88%;
+    --sidebar-accent-foreground: 270 30% 15%;
+    --sidebar-border: 140 25% 88%;
+    --sidebar-ring: 270 75% 55%;
   }
 
   .dark {
@@ -131,7 +131,7 @@ All colors MUST be HSL.
     opacity: 0.15;
   }
   
-  /* Gradient background */
+  /* Gradient background - Pastel green to white with purple accents */
   body::after {
     content: '';
     position: fixed;
@@ -142,11 +142,12 @@ All colors MUST be HSL.
     pointer-events: none;
     z-index: -1;
     background: linear-gradient(135deg, 
-      hsl(120, 25%, 97%) 0%, 
-      hsl(130, 20%, 94%) 25%,
-      hsl(140, 18%, 92%) 50%,
-      hsl(130, 20%, 94%) 75%,
-      hsl(120, 25%, 97%) 100%
+      hsl(0, 0%, 99%) 0%, 
+      hsl(140, 30%, 96%) 20%,
+      hsl(270, 25%, 96%) 40%,
+      hsl(280, 30%, 97%) 60%,
+      hsl(140, 25%, 97%) 80%,
+      hsl(0, 0%, 98%) 100%
     );
   }
 
