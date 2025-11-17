@@ -5,12 +5,10 @@ import Sponsors from "@/components/Sponsors";
 import Organizers from "@/components/Organizers";
 import Registration from "@/components/Registration";
 import Footer from "@/components/Footer";
-import ThemeToggle from "@/components/ThemeToggle";
 
 const Index = () => {
   return (
     <div className="min-h-screen flex flex-col relative">
-      <ThemeToggle />
       <div className="flex-grow">
         <Hero />
         <About />
