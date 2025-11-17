@@ -62,44 +62,6 @@ All colors MUST be HSL.
     --sidebar-ring: 270 75% 55%;
   }
 
-  .dark {
-    --background: 99 20% 8%;
-    --foreground: 0 0% 98%;
-
-    --card: 99 12% 12%;
-    --card-foreground: 0 0% 98%;
-
-    --popover: 99 12% 12%;
-    --popover-foreground: 0 0% 98%;
-
-    --primary: 105 70% 55%; /* Bright lime green for dark mode */
-    --primary-foreground: 99 20% 8%;
-
-    --secondary: 99 15% 20%;
-    --secondary-foreground: 0 0% 98%;
-
-    --muted: 99 12% 18%;
-    --muted-foreground: 0 0% 70%;
-
-    --accent: 142 76% 45%;
-    --accent-foreground: 0 0% 98%;
-
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 120 20% 96%;
-
-    --border: 99 12% 28%;
-    --input: 99 12% 15%;
-    --ring: 105 70% 55%;
-
-    --sidebar-background: 99 12% 12%;
-    --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 105 70% 55%;
-    --sidebar-primary-foreground: 99 20% 8%;
-    --sidebar-accent: 99 15% 20%;
-    --sidebar-accent-foreground: 0 0% 98%;
-    --sidebar-border: 99 12% 28%;
-    --sidebar-ring: 105 70% 55%;
-  }
 }
 
 @layer base {
@@ -126,10 +88,6 @@ All colors MUST be HSL.
     opacity: 0.35;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='6.0' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
   }
-
-  .dark body::before {
-    opacity: 0.15;
-  }
   
   /* Gradient background - Pastel green to white with purple accents */
   body::after {
@@ -148,16 +106,6 @@ All colors MUST be HSL.
       hsl(280, 30%, 97%) 60%,
       hsl(140, 25%, 97%) 80%,
       hsl(0, 0%, 98%) 100%
-    );
-  }
-
-  .dark body::after {
-    background: linear-gradient(135deg, 
-      hsl(99, 25%, 6%) 0%, 
-      hsl(99, 20%, 7%) 25%,
-      hsl(99, 18%, 9%) 50%,
-      hsl(99, 20%, 7%) 75%,
-      hsl(99, 25%, 6%) 100%
     );
   }
 }
